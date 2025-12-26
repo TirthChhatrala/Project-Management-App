@@ -152,6 +152,17 @@ project-management-app/
 ### Getting Started
 
 1. **Login**: Enter your name and email on the login page
+   
+   **Test Credentials:**
+   
+   *Admin Access:*
+   - Username: `Admin User`
+   - E-Mail: `admin@gmail.com`
+   
+   *User Access:*
+   - Username: `Normal User`
+   - E-Mail: `user@example.com`
+
 2. **Dashboard**: View all your projects in a grid layout
 3. **Create Project**: Click "+ New Project" to create a new project
 4. **Open Project**: Click on any project card to view its boards
